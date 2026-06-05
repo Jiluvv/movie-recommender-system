@@ -16,6 +16,9 @@
 - `streamlit_app.py` — Streamlit UI
 - `data/` — исходные и обработанные данные; `data/processed/models/` — предобученные модели
 
+Данные можно скачать на Kaggle
+https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset
+
 
 Установка (локально, macOS / bash)
 
