@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+sqlalchemy
+psycopg2-binary
+streamlit
+lightfm
+torch
+sentence-transformers
+passlib
